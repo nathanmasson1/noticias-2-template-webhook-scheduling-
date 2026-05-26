@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Cidade",
+    "slug": "cidade",
+    "description": "Obras, bairros, mobilidade, seguranca e cotidiano de Brasil"
+  },
+  {
+    "name": "Politica",
+    "slug": "politica",
+    "description": "Camara, prefeitura, decisoes publicas e bastidores locais"
+  },
+  {
+    "name": "Cultura",
+    "slug": "cultura",
+    "description": "Agenda, memoria, artistas, festas e vida cultural"
+  },
+  {
+    "name": "Servicos",
+    "slug": "servicos",
+    "description": "Alertas uteis, horarios, atendimento publico e comunicados"
+  },
+  {
+    "name": "Esportes",
+    "slug": "esportes",
+    "description": "Times, competicoes, lazer e iniciativas esportivas"
+  },
+  {
+    "name": "Comunidade",
+    "slug": "comunidade",
+    "description": "Historias, personagens, comercio local e iniciativas dos bairros"
+  }
+]

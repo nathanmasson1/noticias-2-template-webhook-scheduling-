@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "label": "Home",
+      "href": "/",
+      "showCategories": false
+    },
+    {
+      "label": "Brasil",
+      "href": "/blog?cat=cidade",
+      "showCategories": true
+    },
+    {
+      "label": "Política",
+      "href": "/blog?cat=politica"
+    },
+    {
+      "label": "Economia",
+      "href": "/blog?cat=servicos"
+    },
+    {
+      "label": "Cultura",
+      "href": "/blog?cat=cultura"
+    },
+    {
+      "label": "Esportes",
+      "href": "/blog?cat=esportes"
+    },
+    {
+      "label": "Enviar pauta",
+      "href": "/contato"
+    }
+  ]
+}

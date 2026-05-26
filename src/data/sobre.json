@@ -1,0 +1,107 @@
+{
+  "seo": {
+    "title": "Sobre",
+    "description": "Conheca o Quanta Notícia, portal de noticias locais, servicos, cultura e historias da cidade.",
+    "image": "/images/de-jaboticabal-hero.png"
+  },
+  "hero": {
+    "label": "Sobre nós",
+    "title": "Jornalismo local",
+    "titleAccent": "com olhar de perto",
+    "subtitle": "Acompanhamos Brasil com informação util, escuta da comunidade e compromisso com a checagem."
+  },
+  "story": {
+    "label": "Nossa história",
+    "title": "Uma redação para",
+    "titleAccent": "a cidade real",
+    "paragraphs": [
+      "O Quanta Notícia nasce para aproximar a informacao publica da rotina de quem mora, trabalha e empreende na cidade.",
+      "Falamos sobre bairros, poder publico, cultura, servicos, esportes e personagens locais com linguagem direta.",
+      "Nosso compromisso e publicar conteudo util, checado e aberto a contribuicoes da comunidade."
+    ],
+    "stats": [
+      {
+        "number": "35+",
+        "label": "bairros"
+      },
+      {
+        "number": "6",
+        "label": "editorias"
+      },
+      {
+        "number": "7",
+        "label": "dias"
+      },
+      {
+        "number": "100%",
+        "label": "local"
+      }
+    ]
+  },
+  "values": {
+    "label": "Nossos valores",
+    "title": "O que nos guia",
+    "subtitle": "Cada publicacao nasce para informar melhor quem vive Brasil.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Proximidade",
+        "text": "O bairro, a rua e a rotina da cidade entram no centro da pauta."
+      },
+      {
+        "number": "02",
+        "title": "Servico publico",
+        "text": "Priorizamos informacoes que ajudam o leitor a se orientar no dia a dia."
+      },
+      {
+        "number": "03",
+        "title": "Checagem",
+        "text": "Apuramos dados, ouvimos fontes e corrigimos quando necessario."
+      },
+      {
+        "number": "04",
+        "title": "Comunidade",
+        "text": "Valorizamos historias, iniciativas e personagens que fazem Brasil acontecer."
+      }
+    ]
+  },
+  "timeline": {
+    "label": "Cobertura",
+    "title": "O que acompanhamos",
+    "items": [
+      {
+        "year": "Cidade",
+        "title": "Rotina dos bairros",
+        "text": "Zeladoria, transito, obras, seguranca, saude, educacao e demandas locais."
+      },
+      {
+        "year": "Politica",
+        "title": "Decisoes publicas",
+        "text": "Prefeitura, Camara, projetos, servicos e impactos para a populacao."
+      },
+      {
+        "year": "Cultura",
+        "title": "Agenda e memoria",
+        "text": "Eventos, artistas, festas, patrimonio, lazer e economia criativa."
+      },
+      {
+        "year": "Comunidade",
+        "title": "Historias de gente",
+        "text": "Personagens, comercio local, iniciativas solidarias e boas ideias."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Tem uma historia de Brasil?",
+    "titleAccent": "Envie para a redacao.",
+    "text": "Sua sugestao pode virar nota, reportagem, entrevista ou alerta de servico.",
+    "ctaPrimary": {
+      "text": "Enviar pauta",
+      "href": "/contato"
+    },
+    "ctaSecondary": {
+      "text": "Ler noticias",
+      "href": "/blog"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Quanta Notícia",
+  "description": "Notícias locais e gerais do Brasil com apuração próxima, serviço público e leitura rápida.",
+  "url": "https://quantanoticia.com.br",
+  "author": "Redação Quanta Notícia",
+  "language": "pt-BR",
+  "logo": "",
+  "footerLogo": "",
+  "favicon": "/favicon.svg",
+  "logoMark": "QN",
+  "ctaText": "Enviar pauta",
+  "ctaHref": "/contato",
+  "theme": {
+    "primary": "#c5162e",
+    "accent": "#0057a8",
+    "font": "newsreader",
+    "dark": "#08111f"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "redacao@quantanoticia.com.br",
+    "phone": "",
+    "address": "Brasil",
+    "name": "Redação"
+  },
+  "legal": {
+    "terms_last_updated": "",
+    "privacy_last_updated": ""
+  },
+  "phone": "",
+  "address": "Brasil",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": ""
+  },
+  "seo": {
+    "title": "Quanta Notícia",
+    "description": "Portal de notícias locais e gerais do Brasil, com informação clara sobre cidades, política, economia, cultura, esportes e serviços."
+  }
+}

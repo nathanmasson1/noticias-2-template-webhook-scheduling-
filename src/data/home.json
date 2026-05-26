@@ -1,0 +1,121 @@
+{
+  "hero": {
+    "badge": "Notícias locais e gerais do Brasil",
+    "title": "O Brasil perto de você, com contexto e serviço",
+    "subtitle": "A Quanta Notícia acompanha cidades, política, economia, cultura, esportes e temas do cotidiano para transformar informação em decisão.",
+    "ctaPrimary": {
+      "text": "Ler agora",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Enviar pauta",
+      "href": "/contato"
+    },
+    "image": "/images/de-jaboticabal-hero.png",
+    "stats": [
+      {
+        "number": "24h",
+        "label": "atualização"
+      },
+      {
+        "number": "6",
+        "label": "editorias"
+      },
+      {
+        "number": "BR",
+        "label": "olhar nacional"
+      }
+    ],
+    "featured": [
+      {
+        "tag": "Brasil",
+        "title": "Decisões públicas, cidades e impactos na rotina"
+      },
+      {
+        "tag": "Economia",
+        "title": "Serviço para bolso, trabalho, consumo e pequenos negócios"
+      },
+      {
+        "tag": "Cultura",
+        "title": "Agenda, memória, diversidade e histórias do país real"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "Cidades",
+        "suffix": "",
+        "label": "vida local",
+        "detail": "bairro, trânsito, saúde, educação e segurança"
+      },
+      {
+        "number": "Brasil",
+        "suffix": "",
+        "label": "poder público",
+        "detail": "política, decisões e seus efeitos"
+      },
+      {
+        "number": "Economia",
+        "suffix": "",
+        "label": "serviço",
+        "detail": "bolso, trabalho e oportunidades"
+      },
+      {
+        "number": "Cultura",
+        "suffix": "",
+        "label": "agenda",
+        "detail": "eventos, personagens e memória"
+      }
+    ],
+    "brands": [
+      "Brasil",
+      "Cidades",
+      "Política",
+      "Economia",
+      "Cultura",
+      "Esportes",
+      "Serviço"
+    ]
+  },
+  "postsGrid": {
+    "label": "Últimas notícias",
+    "title": "Acompanhe os principais assuntos do momento",
+    "subtitle": "Uma seleção direta de notícias, alertas e reportagens para entender o que muda no Brasil e na sua cidade.",
+    "limit": 9,
+    "ctaText": "Ver todas as notícias",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre a Quanta Notícia",
+    "title": "Jornalismo de proximidade com",
+    "titleAccent": "visão de Brasil",
+    "text1": "A Quanta Notícia nasce para conectar o fato local ao cenário nacional. A pauta pode começar na rua, na prefeitura, na escola, no comércio ou no evento cultural, mas sempre chega ao leitor com clareza.",
+    "text2": "Nossa home funciona como uma capa de jornal digital: manchete forte, editorias bem sinalizadas, leitura rápida e espaço aberto para a comunidade sugerir pautas.",
+    "ctaPrimary": {
+      "text": "Conheça a redação",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Brasil que começa nas cidades",
+        "description": "Cobrimos temas nacionais sem perder o impacto prático nos municípios e na vida cotidiana."
+      },
+      {
+        "number": "02",
+        "title": "Serviço público claro",
+        "description": "Explicamos prazos, mudanças, direitos, oportunidades e alertas úteis sem enrolação."
+      },
+      {
+        "number": "03",
+        "title": "Escuta da comunidade",
+        "description": "Recebemos sugestões, denúncias, agendas e histórias de leitores em todo o país."
+      }
+    ]
+  }
+}

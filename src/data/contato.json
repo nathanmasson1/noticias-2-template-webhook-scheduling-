@@ -1,0 +1,84 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Entre em contato com o Quanta Notícia para sugestoes de pauta, agenda, correcao ou parceria editorial.",
+    "image": "/images/de-jaboticabal-hero.png"
+  },
+  "hero": {
+    "label": "Contato",
+    "title": "Fale",
+    "titleAccent": "com a redação",
+    "subtitle": "Tem uma pauta, aviso de bairro, evento ou informação de interesse publico? Envie para o Quanta Notícia."
+  },
+  "methods": [
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"/><polyline points=\"22,6 12,13 2,6\"/></svg>",
+      "title": "E-mail",
+      "detail": "redacao@quantanoticia.com.br",
+      "description": "Envie sua pauta ou correcao."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+      "title": "Instagram",
+      "detail": "@quantanoticia",
+      "description": "Acompanhe chamadas e bastidores da redacao."
+    }
+  ],
+  "form": {
+    "title": "Envie uma mensagem",
+    "subtitle": "Preencha o formulario abaixo e retornaremos o mais breve possivel.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subjectLabel": "Assunto",
+    "subjectPlaceholder": "Selecione um assunto",
+    "subjects": [
+      {
+        "value": "sugestao",
+        "label": "Sugestao de pauta"
+      },
+      {
+        "value": "agenda",
+        "label": "Agenda cultural"
+      },
+      {
+        "value": "correcao",
+        "label": "Correcao de informacao"
+      },
+      {
+        "value": "parceria",
+        "label": "Proposta de parceria"
+      },
+      {
+        "value": "outro",
+        "label": "Outro"
+      }
+    ],
+    "messageLabel": "Mensagem",
+    "messagePlaceholder": "Conte o que esta acontecendo em Brasil...",
+    "submitText": "Enviar mensagem",
+    "successText": "Mensagem enviada!"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "Posso sugerir uma pauta?",
+        "a": "Sim. Envie local, data, contatos e detalhes para a redacao checar as informacoes."
+      },
+      {
+        "q": "Divulgam eventos?",
+        "a": "Sim, quando a agenda tem interesse publico e as informacoes podem ser verificadas."
+      },
+      {
+        "q": "Como pedir uma correcao?",
+        "a": "Informe o link da publicacao, o trecho questionado e a fonte correta para verificacao."
+      },
+      {
+        "q": "Fazem parcerias?",
+        "a": "Sim, desde que a parceria respeite independencia editorial e transparencia com o leitor."
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+    "googleAnalytics": {
+        "measurementId": ""
+    },
+    "metaPixel": {
+        "pixelId": ""
+    },
+    "socialShare": {
+        "enabled": true,
+        "sectionTitle": "Compartilhe nas redes sociais",
+        "platforms": [
+            "facebook",
+            "twitter",
+            "whatsapp",
+            "linkedin",
+            "telegram",
+            "pinterest"
+        ],
+        "style": "icon"
+    },
+    "cookieConsent": {
+        "enabled": false,
+        "headline": "Privacidade e Cookies",
+        "description": "Utilizamos cookies para melhorar sua experiencia. Ao clicar em \"Aceitar\", voce concorda com nossa politica de privacidade.",
+        "buttonAccept": "Aceitar",
+        "buttonReject": "Ler politica",
+        "rejectUrl": "/privacidade",
+        "position": "bottom"
+    },
+    "seo": {
+        "enabled": true,
+        "orgName": "Quanta Notícia",
+        "orgLogo": "/favicon.svg",
+        "sameAs": [],
+        "articleSchema": true,
+        "breadcrumbSchema": true,
+        "websiteSchema": true
+    },
+    "relatedPosts": {
+        "enabled": true,
+        "count": 3
+    },
+    "adsense": {
+        "publisherId": ""
+    },
+    "redirects": {
+        "enabled": true
+    },
+    "ai": {
+        "provider": "gemini",
+        "apiKey": "",
+        "pexelsApiKey": "",
+        "openaiApiKey": "",
+        "geminiApiKey": ""
+    },
+    "aiNews": {
+        "enabled": true,
+        "feedUrl": "https://www.gazetadopovo.com.br/feed/rss/ideias.xml",
+        "portalUrl": "https://www.gazetadopovo.com.br/ideias/",
+        "author": "Lara A. Lopes",
+        "category": "cidade",
+        "reporterImages": [
+            "/uploads/reporters/1779757250785-laura.jpg",
+            "/uploads/reporters/1779757254904-laura-2.jpg",
+            "/uploads/reporters/1779757258733-laura-3.jpg"
+        ],
+        "maxItemsPerRun": 1,
+        "importedSources": [
+            "https://www.jaboticabal.sp.gov.br/portal/noticias/0/3/18853/empreender-sebrae-aqui-de-jaboticabal-participa-do-iii-forum-inspire-se",
+            "https://www.gazetadopovo.com.br/ideias/por-que-presidentes-brasil-nao-falam-ingles",
+            "https://www.gazetadopovo.com.br/ideias/como-funcionam-os-enhanced-games-a-competicao-que-permite-o-doping"
+        ],
+        "importedGuids": [
+            "https://www.jaboticabal.sp.gov.br/portal/noticias/0/3/18853/empreender-sebrae-aqui-de-jaboticabal-participa-do-iii-forum-inspire-se",
+            "https://www.gazetadopovo.com.br/ideias/por-que-presidentes-brasil-nao-falam-ingles/",
+            "https://www.gazetadopovo.com.br/ideias/como-funcionam-os-enhanced-games-a-competicao-que-permite-o-doping/"
+        ],
+        "lastRunAt": "2026-05-26T01:04:39.418Z"
+    },
+    "searchConsole": {
+        "verificationTag": "",
+        "siteUrl": "",
+        "serviceAccountJson": ""
+    },
+    "affiliates": {
+        "enabled": true,
+        "amazonTag": "",
+        "defaultButtonText": "Ver na Amazon",
+        "buttonColor": "#FF9900",
+        "showPrices": true,
+        "showRatings": true,
+        "showProscons": true,
+        "showBadges": true,
+        "disclaimer": "Este artigo contÃƒÂ©m links de afiliado. Podemos receber uma comissÃƒÂ£o por compras feitas atravÃƒÂ©s deles.",
+        "showDisclaimer": true
+    },
+    "emailList": {
+        "brevoApiKey": "",
+        "brevoListId": "",
+        "popup": {
+            "enabled": false,
+            "headline": "Inscreva-se na nossa Newsletter",
+            "subheadline": "Receba os melhores conteÃƒÂºdos direto no seu e-mail.",
+            "triggerType": "scroll",
+            "triggerValue": 20,
+            "showOnce": false
+        },
+        "sidebar": {
+            "enabled": false,
+            "headline": "Newsletter",
+            "subheadline": "Junte-se a nossos leitores!"
+        },
+        "inline": {
+            "enabled": false,
+            "headline": "Gostando do conteÃƒÂºdo?",
+            "subheadline": "Receba artigos como este direto no seu e-mail.",
+            "position": 3
+        },
+        "sequences": []
+    }
+}
